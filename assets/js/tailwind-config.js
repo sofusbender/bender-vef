@@ -1,23 +1,25 @@
-// Bender ehf — Tailwind litakerfi
-// Litir sóttir beint úr lógói Bender (logo_bender_png.png):
-// grænn #28AB4A, kolsvartur texti #221F20
+// Bender ehf — Tailwind litakerfi og letur
+// Grænn og kolsvartur sóttir úr lógói Bender; "paper" og "rule" eru hlutlausir
+// pappírstónar svo grænn liturinn sé bara notaður sem áhersla.
 
 tailwind.config = {
   theme: {
     extend: {
       colors: {
         brand: {
-          DEFAULT: '#28AB4A', // fyllilitur — notaður með dökkum texta ofan á
-          deep: '#167A3A',    // notaður sem texti/broddur/rammi ofan á hvítt — uppfyllir AA
-          light: '#EAF7EE',   // ljós grænn tónn fyrir bakgrunna og merki
+          DEFAULT: '#28AB4A', // fyllilitur, alltaf með dökkum texta ofan á
+          deep: '#167A3A',    // texti, hlekkir og áherslur ofan á ljósu
+          light: '#EAF7EE',
         },
         ink: {
-          DEFAULT: '#221F20', // fyrirsagnir og dökkir fletir
-          soft: '#55504F',    // meginmál / secondary texti
+          DEFAULT: '#221F20',
+          soft: '#55504F',
         },
+        paper: '#F4F2EC',     // ljós pappírstónn fyrir víxlandi kafla
+        rule: '#DEDAD0',      // þunnar línur og rammar
       },
       fontFamily: {
-        sans: ['"Inter"', 'system-ui', 'sans-serif'],
+        sans: ['Archivo', 'system-ui', 'sans-serif'],
       },
     },
   },
