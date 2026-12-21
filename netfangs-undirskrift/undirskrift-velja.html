@@ -56,7 +56,7 @@ table.specs code{font-size:12px;background:var(--brand-light);padding:1px 5px;bo
   <p class="note">Bender-merkið, nafn og tengiliðaupplýsingar efst. Græn lína skiptir, þjónustuloforðið kemur næst, svo öll sex umboðsmerkin og vefslóðirnar undir. Merkin brjóta sig sjálf í tvær línur á mjóum skjá.</p>
   <div class="preview" id="prev-full"></div>
   <div class="bar">
-    <button data-copy="sig-full">Afrita HTML</button>
+    <button data-copy="sig-full">Afrita undirskrift</button>
     <button class="ghost" data-toggle="code-full">Sýna kóða</button>
     <span class="ok" id="ok-full"></span>
   </div>
@@ -70,7 +70,7 @@ table.specs code{font-size:12px;background:var(--brand-light);padding:1px 5px;bo
   <p class="note">Sömu upplýsingar, engin merki. Notaðu þessa á svör þegar fulla undirskriftin er þegar komin fyrr í þræðinum — annars staflast sex merkjaraðir upp í hverjum einasta pósti.</p>
   <div class="preview" id="prev-stutt"></div>
   <div class="bar">
-    <button data-copy="sig-stutt">Afrita HTML</button>
+    <button data-copy="sig-stutt">Afrita undirskrift</button>
     <button class="ghost" data-toggle="code-stutt">Sýna kóða</button>
     <span class="ok" id="ok-stutt"></span>
   </div>
@@ -79,12 +79,12 @@ table.specs code{font-size:12px;background:var(--brand-light);padding:1px 5px;bo
 
 <!-- ══════════ VEFSTÍLL ══════════ -->
 <section>
-  <span class="tag">Nýtt · Vefstíll</span>
-  <h2>Umboðin sem "hnappar" — beint úr útliti vefsins</h2>
-  <p class="note">Í stað flatrar lógóraðar eru umboðin sett í sömu ljósgrænu "chip"-hnappana og beiningarkortið á bender.is notar fyrir vefverslanahlekki. Þetta er sama myndmál og á síðunni sjálfri, ekki bara sömu litir.</p>
+  <span class="tag">Nýtt · Í stíl við nýja vefinn</span>
+  <h2>Hreinar línur, eins og á bender.is</h2>
+  <p class="note">Sama uppbygging og vefurinn: Bender-merkið og nafnið eins og í hausnum, dökk lína eins og efst í lausnalistanum, tengiliðaupplýsingar með litlum merkimiðum eins og „Bender í stuttu máli“ og umboðin í einni hreinni röð. Engir litaðir reitir eða rúnnuð horn. Grænn kemur bara fyrir í Bender-merkinu og vefslóðinni. Línurnar eru myndir svo þær haldist inni þegar límt er í Outlook.</p>
   <div class="preview" id="prev-web"></div>
   <div class="bar">
-    <button data-copy="sig-web">Afrita HTML</button>
+    <button data-copy="sig-web">Afrita undirskrift</button>
     <button class="ghost" data-toggle="code-web">Sýna kóða</button>
     <span class="ok" id="ok-web"></span>
   </div>
@@ -195,56 +195,59 @@ table.specs code{font-size:12px;background:var(--brand-light);padding:1px 5px;bo
 </script>
 
 <script type="text/plain" id="sig-web">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;max-width:520px;">
+<table role="presentation" width="440" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;width:440px;">
   <tr>
-    <td valign="top" style="padding:0 18px 0 0;">
-      <img src="https://sofusbender.github.io/bender-vef/assets/img/sig-bar-green.png" width="4" height="230" alt="" style="display:block;border:0;width:4px;height:230px;">
+    <td valign="middle" width="77" style="width:77px;padding:0 16px 0 0;">
+      <a href="https://sofusbender.github.io/bender-vef/"><img src="https://sofusbender.github.io/bender-vef/assets/img/bender-logo.png" width="61" height="40" alt="Bender ehf" style="display:block;border:0;width:61px;height:40px;"></a>
     </td>
-    <td valign="top">
-      <div style="font-size:10px;font-weight:bold;letter-spacing:1px;text-transform:uppercase;color:#167A3A;padding-bottom:3px;">Bender ehf</div>
-      <div style="font-size:16px;font-weight:bold;color:#221F20;line-height:1.3;">Sófus Máni Bender</div>
-      <div style="font-size:13px;color:#55504F;line-height:1.5;padding-top:2px;">Söluráðgjafi</div>
-      <div style="font-size:13px;color:#221F20;line-height:1.7;padding-top:10px;">
-        <a href="tel:5576050" style="color:#221F20;text-decoration:none;font-weight:bold;">557-6050</a>
-        <span style="color:#DCEEE1;">&#183;</span>
-        <a href="tel:5500143" style="color:#221F20;text-decoration:none;font-weight:bold;">550-0143</a>
-        <span style="color:#DCEEE1;">&#183;</span>
-        <a href="mailto:sofus@bender.is" style="color:#221F20;text-decoration:none;">sofus@bender.is</a>
-      </div>
-      <div style="font-size:12px;color:#55504F;line-height:1.6;padding-top:2px;">
-        Barðastaðir 1-5, 112 Reykjavík
-        <span style="color:#DCEEE1;">&#183;</span>
-        <a href="https://sofusbender.github.io/bender-vef/" style="color:#167A3A;text-decoration:none;font-weight:bold;">bender.is</a>
-      </div>
-
-      <!-- Umboðin sem chip-hnappar, sama stíll og beiningarkortið á vefnum -->
-      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:14px;">
+    <td valign="middle">
+      <div style="font-size:16px;font-weight:bold;color:#221F20;line-height:20px;">Sófus Máni Bender</div>
+      <div style="font-size:13px;color:#55504F;line-height:18px;">Söluráðgjafi, Bender ehf</div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding:12px 0 10px 0;font-size:0;line-height:0;">
+      <img src="https://sofusbender.github.io/bender-vef/assets/img/sig-line-ink.png" width="440" height="2" alt="" style="display:block;border:0;width:440px;height:2px;">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:21px;color:#221F20;">
         <tr>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:7px 12px;">
-            <a href="https://ajvorulistinn.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/aj-logo.png" width="25" height="18" alt="AJ Vörulistinn" style="display:block;border:0;width:25px;height:18px;"></a>
-          </td>
-          <td style="font-size:0;line-height:0;width:8px;">&nbsp;</td>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:9px 12px;">
-            <a href="https://vega.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/vega-logo.png" width="46" height="14" alt="Vega" style="display:block;border:0;width:46px;height:14px;"></a>
-          </td>
-          <td style="font-size:0;line-height:0;width:8px;">&nbsp;</td>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:10px 12px;">
-            <a href="https://bentley.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/bentley-wordmark.png" width="41" height="11" alt="Bentley" style="display:block;border:0;width:41px;height:11px;"></a>
-          </td>
+          <td width="56" style="width:56px;font-size:11px;color:#55504F;">Sími</td>
+          <td width="150" style="width:150px;"><a href="tel:+3545576050" style="color:#221F20;text-decoration:none;font-weight:bold;">557 6050</a></td>
+          <td width="62" style="width:62px;font-size:11px;color:#55504F;">Netfang</td>
+          <td><a href="mailto:sofus@bender.is" style="color:#221F20;text-decoration:none;">sofus@bender.is</a></td>
         </tr>
-        <tr><td colspan="5" style="font-size:0;line-height:0;height:8px;">&nbsp;</td></tr>
         <tr>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:7px 12px;">
-            <a href="https://supersellers.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/supersellers-logo.png" width="18" height="18" alt="SuperSellerS" style="display:block;border:0;width:18px;height:18px;"></a>
-          </td>
-          <td style="font-size:0;line-height:0;width:8px;">&nbsp;</td>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:9px 12px;">
-            <a href="https://proflow.se"><img src="https://sofusbender.github.io/bender-vef/assets/img/proflow-logo.png" width="26" height="14" alt="ProFlow" style="display:block;border:0;width:26px;height:14px;"></a>
-          </td>
-          <td style="font-size:0;line-height:0;width:8px;">&nbsp;</td>
-          <td bgcolor="#EAF7EE" style="background-color:#EAF7EE;border-radius:10px;padding:9px 12px;">
-            <a href="https://lyngsoesystems.com/library"><img src="https://sofusbender.github.io/bender-vef/assets/img/lyngsoe-logo.png" width="24" height="14" alt="Lyngsoe Library Systems" style="display:block;border:0;width:24px;height:14px;"></a>
-          </td>
+          <td style="font-size:11px;color:#55504F;">Beint</td>
+          <td><a href="tel:+3545500143" style="color:#221F20;text-decoration:none;font-weight:bold;">550 0143</a></td>
+          <td style="font-size:11px;color:#55504F;">Vefur</td>
+          <td><a href="https://sofusbender.github.io/bender-vef/" style="color:#167A3A;text-decoration:none;font-weight:bold;">bender.is</a></td>
+        </tr>
+        <tr>
+          <td style="font-size:11px;color:#55504F;">Staður</td>
+          <td colspan="3" style="color:#55504F;">Barðastaðir 1–5, 112 Reykjavík</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding:10px 0 12px 0;font-size:0;line-height:0;">
+      <img src="https://sofusbender.github.io/bender-vef/assets/img/sig-line-rule.png" width="440" height="1" alt="" style="display:block;border:0;width:440px;height:1px;">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <!-- Umboðin í einni röð, sama röð og á vefnum -->
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+        <tr>
+          <td valign="middle" style="padding:0 18px 0 0;"><a href="https://ajvorulistinn.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/aj-logo.png" width="25" height="18" alt="AJ Vörulistinn" style="display:block;border:0;width:25px;height:18px;"></a></td>
+          <td valign="middle" style="padding:0 18px 0 0;"><a href="https://vega.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/vega-logo.png" width="46" height="14" alt="Vega" style="display:block;border:0;width:46px;height:14px;"></a></td>
+          <td valign="middle" style="padding:0 18px 0 0;"><a href="https://bentley.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/bentley-wordmark.png" width="52" height="14" alt="Bentley" style="display:block;border:0;width:52px;height:14px;"></a></td>
+          <td valign="middle" style="padding:0 18px 0 0;"><a href="https://supersellers.is"><img src="https://sofusbender.github.io/bender-vef/assets/img/supersellers-logo.png" width="20" height="20" alt="SuperSellerS" style="display:block;border:0;width:20px;height:20px;"></a></td>
+          <td valign="middle" style="padding:0 18px 0 0;"><a href="https://proflow.se"><img src="https://sofusbender.github.io/bender-vef/assets/img/proflow-logo.png" width="30" height="16" alt="ProFlow" style="display:block;border:0;width:30px;height:16px;"></a></td>
+          <td valign="middle"><a href="https://lyngsoesystems.com/library"><img src="https://sofusbender.github.io/bender-vef/assets/img/lyngsoe-logo.png" width="28" height="16" alt="Lyngsoe Library Systems" style="display:block;border:0;width:28px;height:16px;"></a></td>
         </tr>
       </table>
     </td>
@@ -264,19 +267,26 @@ table.specs code{font-size:12px;background:var(--brand-light);padding:1px 5px;bo
       var key = btn.dataset.copy;
       var raw = document.getElementById(key).textContent.trim();
       var el  = document.getElementById("ok-" + key.replace("sig-",""));
+      var preview = document.getElementById("prev-" + key.replace("sig-",""));
       var done = function(){
-        el.textContent = "Afritað — límdu í undirskriftarstillingar";
-        setTimeout(function(){ el.textContent = ""; }, 2600);
+        el.textContent = "Afritað. Límdu beint í undirskriftarstillingarnar (Ctrl+V).";
+        setTimeout(function(){ el.textContent = ""; }, 3200);
       };
+      // Afritar sniðna undirskrift (ekki kóða) svo hún límist rétt í Outlook og Gmail
       var fallback = function(){
-        var ta = document.createElement("textarea");
-        ta.value = raw; document.body.appendChild(ta); ta.select();
+        var range = document.createRange();
+        range.selectNodeContents(preview);
+        var sel = window.getSelection();
+        sel.removeAllRanges(); sel.addRange(range);
         try{ document.execCommand("copy"); done(); }
-        catch(e){ el.textContent = "Afritun mistókst — opnaðu kóðann"; }
-        document.body.removeChild(ta);
+        catch(e){ el.textContent = "Afritun mistókst. Merktu undirskriftina og afritaðu handvirkt."; }
+        sel.removeAllRanges();
       };
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(raw).then(done, fallback);
+      if(navigator.clipboard && window.ClipboardItem){
+        navigator.clipboard.write([new ClipboardItem({
+          "text/html": new Blob([raw], {type:"text/html"}),
+          "text/plain": new Blob([preview.innerText], {type:"text/plain"})
+        })]).then(done, fallback);
       } else { fallback(); }
     });
   });
